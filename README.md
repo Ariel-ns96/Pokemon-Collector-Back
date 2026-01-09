@@ -17,7 +17,7 @@ Backend de Pokemon-Collector, construido con Node.js y MongoDB Atlas. Maneja tod
 
 ---
 
-## Ver el portfolio
+## Ver aplicación
 
 Podés probar la aplicación en línea aquí:  
 [Aplicación](https://poke-catch-front.vercel.app)
