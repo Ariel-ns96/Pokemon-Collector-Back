@@ -1,0 +1,131 @@
+{
+  "users": [
+    {
+      "uid": "53o9o3zL5U1SQQ21Umnc0Z6XW42n1",
+      "displayName": "Tei",
+      "avatar": 6,
+      "pokedex": {},
+      "masterBalls": 26,
+      "dailyCatches": 70,
+      "seen": 13,
+      "obtained": 64,
+      "rollResetAt": null
+    },
+    {
+      "uid": "5so9o3zL5U1SQQ21Umnc0Z6XW42n1",
+      "displayName": "Mei",
+      "avatar": 0,
+      "pokedex": {},
+      "masterBalls": 26,
+      "dailyCatches": 70,
+      "seen": 62,
+      "obtained": 4,
+      "rollResetAt": null
+    },
+    {
+      "uid": "5so9o3zL5U1SQQ21Umnc0Z6XW35n1",
+      "displayName": "Lei",
+      "avatar": 1,
+      "pokedex": {},
+      "masterBalls": 26,
+      "dailyCatches": 70,
+      "seen": 39,
+      "obtained": 24,
+      "rollResetAt": null
+    },
+    {
+      "uid": "5so9o3zLnU1SQQ21Umnc0Z6XW35n1",
+      "displayName": "Nei",
+      "avatar": 3,
+      "pokedex": {},
+      "masterBalls": 26,
+      "dailyCatches": 70,
+      "seen": 35,
+      "obtained": 27,
+      "rollResetAt": null
+    },
+    {
+      "uid": "b7e84124-6dd4-4207-90bb-05321ffb186f",
+      "displayName": "#Guest7841",
+      "avatar": 9,
+      "pokedex": {
+        "40": {
+          "id": 40,
+          "variants": {
+            "normal": {
+              "seen": 1,
+              "obtained": 1
+            },
+            "shiny": {
+              "seen": 0,
+              "obtained": 0
+            }
+          },
+          "name": "wigglytuff",
+          "rarity": "common",
+          "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/40.png",
+          "shinySprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/40.png",
+          "animatedSprite": "https://img.pokemondb.net/sprites/black-white/anim/normal/wigglytuff.gif",
+          "animatedShinySprite": "https://img.pokemondb.net/sprites/black-white/anim/shiny/wigglytuff.gif",
+          "height": 1,
+          "weight": 12,
+          "types": [
+            "normal",
+            "fairy"
+          ],
+          "weaknesses": [
+            "fighting",
+            "poison",
+            "steel"
+          ],
+          "stats": {
+            "hp": 140,
+            "attack": 70,
+            "defense": 45,
+            "speed": 45
+          },
+          "description": "The body is soft and rubbery. When angered, it will suck in air and inflate itself to an enormous size.",
+          "audio": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/legacy/40.ogg"
+        }
+      },
+      "masterBalls": 288,
+      "dailyCatches": 857,
+      "seen": 120,
+      "obtained": 228,
+      "rollResetAt": null
+    },
+    {
+      "uid": "3dc8c601-a20a-43c3-8df6-25a6a2f9c9c7",
+      "displayName": "#Guest3860",
+      "avatar": 8,
+      "pokedex": {},
+      "masterBalls": 2,
+      "dailyCatches": 3,
+      "seen": 29,
+      "obtained": 37,
+      "rollResetAt": null
+    },
+    {
+      "uid": "5ff7676e-f711-4bcd-80c2-d37a3a0485c2",
+      "displayName": "#Guest5767",
+      "avatar": 2,
+      "pokedex": {},
+      "masterBalls": 2,
+      "dailyCatches": 1,
+      "seen": 69,
+      "obtained": 47,
+      "rollResetAt": null
+    },
+    {
+      "uid": "5so9ozLnU1SQQ21Umnc0Z6XW35n1",
+      "displayName": "Nai",
+      "avatar": 0,
+      "pokedex": {},
+      "masterBalls": 2,
+      "dailyCatches": 5,
+      "seen": 0,
+      "obtained": 0,
+      "rollResetAt": null
+    }
+  ]
+}
